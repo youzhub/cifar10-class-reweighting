@@ -1,0 +1,7 @@
+# 项目源码、训练与图表直接使用的依赖；完整锁定环境见 requirements.txt。
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+numpy==2.4.6
+matplotlib==3.11.2
+pillow==12.3.0
